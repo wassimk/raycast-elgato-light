@@ -209,7 +209,7 @@
   "dependencies": {
     "@raycast/api": "^1.76.0",
     "sha256-file": "^1.0.0",
-    "tar": "^7.2.0"
+    "tar": "^8.0.2"
   },
   "devDependencies": {
     "@raycast/eslint-config": "^2.0.0",
